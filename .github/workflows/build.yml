@@ -7,7 +7,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Build
-        uses: jcdcdev/jcdcdev.Umbraco.GitHub.Build@v18
+        uses: jcdcdev/jcdcdev.Umbraco.GitHub.Build@v19
         with:
           project-name: jcdcdev.Umbraco.ReadingTime
           project-path: src/jcdcdev.Umbraco.ReadingTime/jcdcdev.Umbraco.ReadingTime.csproj

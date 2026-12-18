@@ -177,7 +177,7 @@ public class ReadingTimeHealthCheck : HealthCheck
         while (moreRecords)
         {
             var children = _contentService
-                .GetPagedChildren(content.Id, page, PageSize, out var totalRecords)
+                .GetPagedChildren(content.Id, page, PageSize, out var totalRecords, propertyAliases: null, filter: null, ordering: null)
                 .ToList();
 
             foreach (var child in children)
@@ -219,7 +219,7 @@ public class ReadingTimeHealthCheck : HealthCheck
         while (moreRecords)
         {
             var children = _contentService
-                .GetPagedChildren(content.Id, page, PageSize, out var totalRecords)
+                .GetPagedChildren(content.Id, page, PageSize, out var totalRecords, propertyAliases: null, filter: null, ordering: null)
                 .ToList();
 
             foreach (var child in children)
@@ -268,7 +268,7 @@ public class ReadingTimeHealthCheck : HealthCheck
         while (moreRecords)
         {
             var children = _contentService
-                .GetPagedChildren(content.Id, page, PageSize, out var totalRecords)
+                .GetPagedChildren(content.Id, page, PageSize, out var totalRecords, propertyAliases: null, filter: null, ordering: null)
                 .ToList();
 
             foreach (var child in children)
