@@ -18,9 +18,9 @@ internal class ReadingTimeTextValueProvider : ReadingTimeValueProviderBase
 
     public override bool CanConvert(IPropertyType type) => _supported.Contains(type.PropertyEditorAlias);
 
-    public override TimeSpan? GetReadingTime(IProperty property, string? culture, string? segment, IEnumerable<string> availableCultures, ReadingTimeConfiguration config)
+    public override TimeSpan? GetReadingTime(IProperty property, string? culture, string? segment, IContentBase content, ReadingTimeConfiguration config)
     {
-        var value = property.GetValue(culture, segment, true);
+        var value = property.GetValue(PropertyCulture(property, culture), PropertySegment(property, segment), true);
         if (value is string text)
         {
             return text.GetReadingTime(config.WordsPerMinute);

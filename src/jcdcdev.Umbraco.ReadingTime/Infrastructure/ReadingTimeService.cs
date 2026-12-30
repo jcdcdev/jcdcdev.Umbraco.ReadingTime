@@ -99,9 +99,7 @@ public class ReadingTimeService : IReadingTimeService
                 continue;
             }
 
-            var propertyCulture = property.PropertyType.VariesByCulture() ? culture : null;
-            var propertySegment = property.PropertyType.VariesBySegment() ? segment : null;
-            var readingTime = provider.GetReadingTime(property, propertyCulture, propertySegment, content.AvailableCultures, config);
+            var readingTime = provider.GetReadingTime(property, culture, segment, content, config);
             if (readingTime.HasValue)
             {
                 time += readingTime.Value;
