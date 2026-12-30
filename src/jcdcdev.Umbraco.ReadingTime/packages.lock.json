@@ -63,11 +63,11 @@
       },
       "jcdcdev.Umbraco.Core": {
         "type": "Direct",
-        "requested": "[19.0.0-alpha.2, 20.0.0)",
-        "resolved": "19.0.0-alpha.2",
-        "contentHash": "lKEAX6PdliCKP8u6t2DPglSuoPzHoXByBOuC5R+TwkZc9uY3SUBZqrdRlibWgmEP/8DUBeBTioVSRQhXJRegng==",
+        "requested": "[19.0.0, 20.0.0)",
+        "resolved": "19.0.0",
+        "contentHash": "jpzNeMOVv7+nJhTpmnNkhoGrvBTtIiEAiZdzvib5ttQGXpEg1LuULEsE8mlMI/XTyi6eO/pRuSuij59jnKkqvw==",
         "dependencies": {
-          "Umbraco.Cms.Web.Common": "19.0.0-rc1"
+          "Umbraco.Cms.Web.Common": "[19.0.0, 20.0.0)"
         }
       },
       "Umbraco.Cms.Api.Common": {
