@@ -23,7 +23,7 @@ The following editors are currently supported:
 
 ### Install Package
 
-```csharp
+```powershell
 dotnet add package jcdcdev.Umbraco.ReadingTime 
 ```
 
@@ -52,6 +52,7 @@ Thank you to the following projects and individuals for their contributions. Hig
 - LottePitcher - [opinionated-package-starter](https://github.com/LottePitcher/opinionated-package-starter)
 - Matthew-Wise - [Matthew-Wise](https://github.com/Matthew-Wise)
 - Miguel Guedelha - [Miguel Guedelha](https://github.com/MiguelGuedelha)
+- robertjf - [github.com](https://github.com/robertjf)
 
 
 
