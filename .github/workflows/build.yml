@@ -14,3 +14,7 @@ jobs:
           npm-working-dir: src/jcdcdev.Umbraco.ReadingTime.Client
           npm-enabled: true
           npm-version: "22.x"
+      - name: Test
+        uses: jcdcdev/jcdcdev.Umbraco.GitHub.Test@v17
+        with:
+          solution-path: src/jcdcdev.Umbraco.ReadingTime.sln
