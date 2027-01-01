@@ -66,11 +66,11 @@ const editors: Array<UmbExtensionManifest> = [
                     },
                     {
                         alias: "minUnit",
-                        value: "Minute"
+                        value: ["Minute"]
                     },
                     {
                         alias: "maxUnit",
-                        value: "Hour"
+                        value: ["Hour"]
                     },
                     {
                         alias: "hideVariationWarning",

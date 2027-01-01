@@ -12,10 +12,12 @@ public class ReadingTimeConfiguration
 
     [ConfigurationField(Constants.Configuration.MinUnit)]
     [JsonPropertyName(Constants.Configuration.MinUnit)]
+    [JsonConverter(typeof(StringArrayOrSingleJsonConverter))]
     public string[] MinUnit { get; set; } = Array.Empty<string>();
 
     [ConfigurationField(Constants.Configuration.MaxUnit)]
     [JsonPropertyName(Constants.Configuration.MaxUnit)]
+    [JsonConverter(typeof(StringArrayOrSingleJsonConverter))]
     public string[] MaxUnit { get; set; } = Array.Empty<string>();
 
     [ConfigurationField(Constants.Configuration.HideVariationWarning)]
@@ -30,14 +32,10 @@ public class ReadingTimeConfiguration
     {
         return minUnit?.ToLowerInvariant() switch
         {
-            "millisecond" => TimeUnit.Millisecond,
             "second" => TimeUnit.Second,
             "minute" => TimeUnit.Minute,
             "hour" => TimeUnit.Hour,
             "day" => TimeUnit.Day,
-            "week" => TimeUnit.Week,
-            "month" => TimeUnit.Month,
-            "year" => TimeUnit.Year,
             _ => fallBack
         };
     }
