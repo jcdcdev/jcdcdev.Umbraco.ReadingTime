@@ -20,6 +20,10 @@ jobs:
           project-path: src/jcdcdev.Umbraco.ReadingTime/jcdcdev.Umbraco.ReadingTime.csproj
           npm-working-dir: src/jcdcdev.Umbraco.ReadingTime.Client
           npm-enabled: true
+      - name: Test
+        uses: jcdcdev/jcdcdev.Umbraco.GitHub.Test@v18
+        with:
+          solution-path: src/jcdcdev.Umbraco.ReadingTime.sln
       - name: NuGet login (OIDC → temp API key)
         uses: NuGet/login@v1
         id: login
