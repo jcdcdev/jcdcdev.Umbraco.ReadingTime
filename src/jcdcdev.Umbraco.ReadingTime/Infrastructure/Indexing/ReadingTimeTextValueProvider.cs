@@ -20,7 +20,7 @@ internal class ReadingTimeTextValueProvider : ReadingTimeValueProviderBase
 
     public override TimeSpan? GetReadingTime(IProperty property, string? culture, string? segment, IEnumerable<string> availableCultures, ReadingTimeConfiguration config)
     {
-        var value = property.GetValue(culture, segment, true);
+        var value = property.GetValue(culture, segment, false);
         if (value is string text)
         {
             return text.GetReadingTime(config.WordsPerMinute);
