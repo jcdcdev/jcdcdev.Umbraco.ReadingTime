@@ -23,6 +23,10 @@
     </PropertyGroup>
 
     <ItemGroup>
+        <InternalsVisibleTo Include="jcdcdev.Umbraco.ReadingTime.Tests" />
+    </ItemGroup>
+
+    <ItemGroup>
         <PackageReference Include="Umbraco.Cms.Api.Common" Version="[17.0.0,18.0.0)" />
         <PackageReference Include="jcdcdev.Umbraco.Core" Version="[17.0.0,18.0.0)" />
         <PackageReference Include="Humanizer" Version="3.0.1" />

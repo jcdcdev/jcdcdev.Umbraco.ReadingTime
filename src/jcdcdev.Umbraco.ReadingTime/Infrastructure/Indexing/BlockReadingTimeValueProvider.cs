@@ -1,4 +1,4 @@
-﻿using jcdcdev.Umbraco.ReadingTime.Core.PropertyEditors;
+using jcdcdev.Umbraco.ReadingTime.Core.PropertyEditors;
 using Umbraco.Cms.Core;
 using Umbraco.Cms.Core.Models;
 using Umbraco.Cms.Core.PropertyEditors;
@@ -15,7 +15,7 @@ public class BlockReadingTimeValueProvider(IBlockValuePropertyIndexValueFactory 
     {
         // TODO - Improve this
         var contentTypeDictionary = contentTypeService.GetAll().ToDictionary(x => x.Key, x => x);
-        var values = converter.GetIndexValues(property, culture, segment, true, availableCultures, contentTypeDictionary);
+        var values = converter.GetIndexValues(property, culture, segment, false, availableCultures, contentTypeDictionary);
         return ProcessIndexValues(values, config.WordsPerMinute);
     }
 }

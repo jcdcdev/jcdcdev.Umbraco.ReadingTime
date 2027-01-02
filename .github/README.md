@@ -23,7 +23,7 @@ The following editors are currently supported:
 
 ### Install Package
 
-```csharp
+```powershell
 dotnet add package jcdcdev.Umbraco.ReadingTime 
 ```
 
@@ -38,8 +38,6 @@ When creating a new data type, the default will be 200 words per minute.
 > [!NOTE]
 > This project takes security and support seriously.
 > Please visit the [Security](https://github.com/jcdcdev/jcdcdev.Umbraco.ReadingTime?tab=security-ov-file) page for more information.
-
-
 
 ## Contributing
 
