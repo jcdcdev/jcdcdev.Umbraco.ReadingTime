@@ -7,9 +7,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Build
-        uses: jcdcdev/jcdcdev.Umbraco.GitHub.Build@v18
+        uses: jcdcdev/jcdcdev.Umbraco.GitHub.Build@v19
         with:
           project-name: jcdcdev.Umbraco.ReadingTime
           project-path: src/jcdcdev.Umbraco.ReadingTime/jcdcdev.Umbraco.ReadingTime.csproj
           npm-working-dir: src/jcdcdev.Umbraco.ReadingTime.Client
           npm-enabled: true
+      - name: Test
+        uses: jcdcdev/jcdcdev.Umbraco.GitHub.Test@v19
+        with:
+          solution-path: src/jcdcdev.Umbraco.ReadingTime.sln
